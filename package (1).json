@@ -1,0 +1,17 @@
+export type Side = "buy" | "sell";
+export type OrderType = "market" | "limit" | "stop";
+export type MarginType = "cross" | "isolated";
+
+export interface User {
+  id: string;
+  name: string;
+  email: string;
+}
+
+export interface Market {
+  symbol: string;
+  display: string;
+  category: "crypto" | "commodity";
+  markPrice: number;
+  fundingRate: number;
+}
